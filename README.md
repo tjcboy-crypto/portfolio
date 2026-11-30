@@ -1,6 +1,6 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Licheng👋
 
-**(Your major) student · Future data analyst**
+**Business Analytics student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
 (Your photo goes here.)
@@ -8,7 +8,7 @@
 ## About me
 
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
+I am a Business Analytics student at the University of Delaware with an interest in finance and investment banking. I have internship experience at China Post Securities, where I worked with financial sales data and Excel. I am passionate about using data analytics to support business and financial decision-making.
 
 ## My skills
 
